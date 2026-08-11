@@ -1,0 +1,43 @@
+# Rust / Cargo
+target/
+**/*.rs.bk
+
+# Compiled binaries
+/rdb
+/rdb-v0
+/fish_novel
+*.exe
+*.dll
+*.so
+*.dylib
+
+# Release archives
+*.zip
+*.tar.gz
+*.tgz
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon?
+._*
+
+# IDE / Editor
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.fleet/
+.helix/
+
+# Tooling caches
+.serena/
+.claude/
+.codegraph/
+
+# Runtime / local state (root config.json tracked as canonical config; src/ copies are stale artifacts)
+/progress.json
+/src/config.json
+/src/progress.json

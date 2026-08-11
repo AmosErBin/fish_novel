@@ -1,0 +1,21 @@
+[package]
+name = "fish_novel"
+version = "0.1.0"
+edition = "2021"
+authors = ["AmosErBin"]
+license = "MIT"
+description = "透明悬浮窗小说阅读器，基于 Rust + macOS Cocoa"
+repository = "https://github.com/AmosErBin/fish_novel"
+keywords = ["macos", "novel", "reader", "overlay", "hotkey"]
+categories = ["gui"]
+
+[dependencies]
+serde       = { version = "1", features = ["derive"] }
+serde_json  = "1"
+anyhow      = "1"
+global-hotkey = "0.5"
+
+[target.'cfg(target_os = "macos")'.dependencies]
+# 成熟稳定的 macOS Cocoa 绑定
+cocoa = "0.25"
+objc  = "0.2"

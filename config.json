@@ -1,0 +1,13 @@
+{
+  "novel_path": "xxx.txt",
+  "opacity": 0.35,
+  "font_size": 12,
+  "chars_per_line": 30,
+  "font_color": "#A9A9A9",
+  "window_x": 100,
+  "window_y": 50,
+  "hotkey_next": "Alt+Right",
+  "hotkey_prev": "Alt+Left",
+  "hotkey_toggle_top": "Alt+T",
+  "hotkey_hide": "Alt+H"
+}
